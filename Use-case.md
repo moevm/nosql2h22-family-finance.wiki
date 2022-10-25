@@ -1,5 +1,7 @@
 # Сценарии использования
 
+![варианты использования](https://user-images.githubusercontent.com/54950459/197796519-a9d89dce-2fd2-4f50-bfca-f4c9b69755ef.png)
+
 # Макет
 ![image](https://user-images.githubusercontent.com/54901919/197795821-27f118ce-efee-4fb1-a420-29daded4c79e.png)
 
